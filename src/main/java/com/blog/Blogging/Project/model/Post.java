@@ -15,6 +15,7 @@ public class Post {
     @Column(name = "Author")
     private String author;
 
+    //default constructor
     public Post() {
     }
 
@@ -24,7 +25,7 @@ public class Post {
         this.content = content;
         this.author = author;
     }
-
+    //getter and setter
     public int getId() {
         return id;
     }
